@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "name": "credit_check",
+      "field": "creditScore",
+      "operator": ">",
+      "value": 700
+    },
+    {
+      "name": "income_check",
+      "field": "income",
+      "operator": ">",
+      "value": 30000
+    }
+  ]
+}
